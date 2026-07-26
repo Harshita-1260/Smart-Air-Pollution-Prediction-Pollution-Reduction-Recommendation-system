@@ -1,1 +1,3 @@
-model/india_model.pkl
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
