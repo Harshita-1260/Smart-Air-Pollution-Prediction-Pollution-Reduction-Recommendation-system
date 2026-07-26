@@ -102,11 +102,7 @@ The application predicts the AQI and provides:
 - Health Information
 - AQI Progress Bar
 - Pollution Reduction Suggestions
-
 ---
-
-## 🚀 Installation
-
 
 
 ## 🎯 Project Objective
